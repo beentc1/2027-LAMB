@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lamb ring dance</title>
+<title>2027-LAMB</title>
 <meta name="claude:search" content="A 2027 New Year card: a 9-second looping pixel animation of four lambs leaping in a ring around three candles on a black ground, with the greeting in a dot-matrix typeface centred over it at every aspect ratio. It cycles through ASCII, white two-tone, pixel-art and red two-tone looks under CRT and paper textures. A dark side panel sets style, resolution, aspect ratio, playback and effects, and saves a seamless video or a PNG.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitcount+Single:CRSV,wght@0,400&display=swap">
@@ -68,7 +68,7 @@ body.closed #open{display:block}
   <button id="open" type="button">Settings</button>
 </main>
 <aside id="panel" aria-label="Controls">
-  <div class="head"><b><i class="rec" id="recInd"></i>Lamb ring dance</b><button id="close" class="hide" type="button">Hide</button></div>
+  <div class="head"><b><i class="rec" id="recInd"></i>2027-LAMB</b><button id="close" class="hide" type="button">Hide</button></div>
 
   <section class="sec">
     <h2>GRAPHICS</h2>
@@ -981,7 +981,7 @@ $('recBtn').addEventListener('click', () => {
     const blob = new Blob(chunks, { type: ty.mime });
     status('Waiting for you to confirm the save…');
     try {
-      await dl.save({ filename: `lamb-ring-dance-${ratioTag()}.${ty.ext}`, data: blob });
+      await dl.save({ filename: `2027-LAMB-${ratioTag()}.${ty.ext}`, data: blob });
       status(`Video saved (${ty.ext.toUpperCase()}, ${(blob.size / 1e6).toFixed(1)} MB).`);
     } catch (err) { status(saveError(err)); }
     lockExport(false);
@@ -995,7 +995,7 @@ $('pngBtn').addEventListener('click', () => {
   lockExport(true);
   view.toBlob(async blob => {
     try {
-      await dl.save({ filename: `lamb-ring-dance-${ratioTag()}-${t.toFixed(1)}s.png`, data: blob });
+      await dl.save({ filename: `2027-LAMB-${ratioTag()}-${t.toFixed(1)}s.png`, data: blob });
       status('Frame saved as PNG.');
     } catch (err) { status(saveError(err)); }
     lockExport(false);
