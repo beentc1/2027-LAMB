@@ -6,6 +6,16 @@ Four red lambs leap in a ring around three candles. The candles are the only lig
 
 **Live:** https://beentc1.github.io/2027-LAMB/
 
+## Greeting
+
+> HAPPY NEW YEAR 2027
+>
+> On a straight road, someone always has to come last.
+> In a circle, no one is ever left behind.
+> So take your time this year, and go round with us.
+
+The text is drawn into the frame, so it is part of every exported video and PNG. It stays centred, 60 units from the top and bottom edges (on a 1048-unit artboard), at every aspect ratio.
+
 ## Looks
 
 The animation cycles through four looks, one per quarter of the 9-second loop, with a pixel-dither dissolve between them:
@@ -31,6 +41,6 @@ Keyboard: `P` style · `+` / `−` resolution · `Space` play · `H` hide the pa
 
 ## Notes
 
-- Everything is one self-contained `index.html`: canvas 2D, no build step, no dependencies.
+- Everything is one `index.html`: canvas 2D, no build step. The only thing it loads is the typeface, [Bitcount Single](https://fonts.google.com/specimen/Bitcount+Single), from Google Fonts.
 - Every motion repeats a whole number of times in 9 seconds, so the exported video loops without a seam.
 - Video export uses the browser's `MediaRecorder` (MP4 where supported, otherwise WebM) and records in real time, so keep the tab visible while it records.
